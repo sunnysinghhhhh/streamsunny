@@ -1,6 +1,1 @@
-{
-  "name": "PrismStream",
-  "description": "Modular Android streaming app with Media3 ExoPlayer, Liquid Glass navigation, Room cache, Firebase Auth & sync, and federated extension providers.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
+["https://raw.githubusercontent.com/self-similarity/MegaRepo/builds/repo.json"]
